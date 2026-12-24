@@ -1,0 +1,1682 @@
+[
+  {
+    "tick": 264,
+    "other": "Cloth",
+    "water": 109396,
+    "reaction": -109396,
+    "net": 0
+  },
+  {
+    "tick": 265,
+    "other": "Cloth",
+    "water": 78374,
+    "reaction": -78374,
+    "net": 0
+  },
+  {
+    "tick": 266,
+    "other": "Cloth",
+    "water": 60999,
+    "reaction": -60999,
+    "net": 0
+  },
+  {
+    "tick": 267,
+    "other": "Cloth",
+    "water": 91277,
+    "reaction": -91277,
+    "net": 0
+  },
+  {
+    "tick": 268,
+    "other": "Cloth",
+    "water": 127774,
+    "reaction": -127774,
+    "net": 0
+  },
+  {
+    "tick": 269,
+    "other": "Hair",
+    "water": 96631,
+    "reaction": -96631,
+    "net": 0
+  },
+  {
+    "tick": 270,
+    "other": "Hair",
+    "water": 61601,
+    "reaction": -61601,
+    "net": 0
+  },
+  {
+    "tick": 271,
+    "other": "Cloth",
+    "water": 57452,
+    "reaction": -57452,
+    "net": 0
+  },
+  {
+    "tick": 272,
+    "other": "Cloth",
+    "water": 60974,
+    "reaction": -60974,
+    "net": 0
+  },
+  {
+    "tick": 273,
+    "other": "Cloth",
+    "water": 79789,
+    "reaction": -79789,
+    "net": 0
+  },
+  {
+    "tick": 274,
+    "other": "Cloth",
+    "water": 62753,
+    "reaction": -62753,
+    "net": 0
+  },
+  {
+    "tick": 275,
+    "other": "Cloth",
+    "water": 94135,
+    "reaction": -94135,
+    "net": 0
+  },
+  {
+    "tick": 276,
+    "other": "Cloth",
+    "water": 56215,
+    "reaction": -56215,
+    "net": 0
+  },
+  {
+    "tick": 277,
+    "other": "Hair",
+    "water": 48773,
+    "reaction": -48773,
+    "net": 0
+  },
+  {
+    "tick": 278,
+    "other": "Cloth",
+    "water": 65193,
+    "reaction": -65193,
+    "net": 0
+  },
+  {
+    "tick": 279,
+    "other": "Hair",
+    "water": 68358,
+    "reaction": -68358,
+    "net": 0
+  },
+  {
+    "tick": 280,
+    "other": "Hair",
+    "water": 72785,
+    "reaction": -72785,
+    "net": 0
+  },
+  {
+    "tick": 281,
+    "other": "Hair",
+    "water": 66143,
+    "reaction": -66143,
+    "net": 0
+  },
+  {
+    "tick": 282,
+    "other": "Cloth",
+    "water": 90856,
+    "reaction": -90856,
+    "net": 0
+  },
+  {
+    "tick": 283,
+    "other": "Cloth",
+    "water": 57956,
+    "reaction": -57956,
+    "net": 0
+  },
+  {
+    "tick": 284,
+    "other": "Hair",
+    "water": 63321,
+    "reaction": -63321,
+    "net": 0
+  },
+  {
+    "tick": 285,
+    "other": "Cloth",
+    "water": 65572,
+    "reaction": -65572,
+    "net": 0
+  },
+  {
+    "tick": 286,
+    "other": "Cloth",
+    "water": 87042,
+    "reaction": -87042,
+    "net": 0
+  },
+  {
+    "tick": 287,
+    "other": "Cloth",
+    "water": 95225,
+    "reaction": -95225,
+    "net": 0
+  },
+  {
+    "tick": 288,
+    "other": "Hair",
+    "water": 62950,
+    "reaction": -62950,
+    "net": 0
+  },
+  {
+    "tick": 289,
+    "other": "Cloth",
+    "water": 62753,
+    "reaction": -62753,
+    "net": 0
+  },
+  {
+    "tick": 290,
+    "other": "Cloth",
+    "water": 42547,
+    "reaction": -42547,
+    "net": 0
+  },
+  {
+    "tick": 291,
+    "other": "Cloth",
+    "water": 63243,
+    "reaction": -63243,
+    "net": 0
+  },
+  {
+    "tick": 292,
+    "other": "Cloth",
+    "water": 62421,
+    "reaction": -62421,
+    "net": 0
+  },
+  {
+    "tick": 293,
+    "other": "Hair",
+    "water": 63679,
+    "reaction": -63679,
+    "net": 0
+  },
+  {
+    "tick": 294,
+    "other": "Cloth",
+    "water": 86093,
+    "reaction": -86093,
+    "net": 0
+  },
+  {
+    "tick": 295,
+    "other": "Cloth",
+    "water": 108761,
+    "reaction": -108761,
+    "net": 0
+  },
+  {
+    "tick": 296,
+    "other": "Cloth",
+    "water": 113426,
+    "reaction": -113426,
+    "net": 0
+  },
+  {
+    "tick": 297,
+    "other": "Cloth",
+    "water": 91635,
+    "reaction": -91635,
+    "net": 0
+  },
+  {
+    "tick": 298,
+    "other": "Cloth",
+    "water": 56776,
+    "reaction": -56776,
+    "net": 0
+  },
+  {
+    "tick": 299,
+    "other": "Cloth",
+    "water": 60512,
+    "reaction": -60512,
+    "net": 0
+  },
+  {
+    "tick": 300,
+    "other": "Cloth",
+    "water": 52545,
+    "reaction": -52545,
+    "net": 0
+  },
+  {
+    "tick": 301,
+    "other": "Cloth",
+    "water": 73097,
+    "reaction": -73097,
+    "net": 0
+  },
+  {
+    "tick": 302,
+    "other": "Cloth",
+    "water": 94171,
+    "reaction": -94171,
+    "net": 0
+  },
+  {
+    "tick": 303,
+    "other": "Cloth",
+    "water": 121122,
+    "reaction": -121122,
+    "net": 0
+  },
+  {
+    "tick": 304,
+    "other": "Cloth",
+    "water": 79636,
+    "reaction": -79636,
+    "net": 0
+  },
+  {
+    "tick": 305,
+    "other": "Cloth",
+    "water": 52932,
+    "reaction": -52932,
+    "net": 0
+  },
+  {
+    "tick": 306,
+    "other": "Cloth",
+    "water": 68868,
+    "reaction": -68868,
+    "net": 0
+  },
+  {
+    "tick": 307,
+    "other": "Cloth",
+    "water": 85411,
+    "reaction": -85411,
+    "net": 0
+  },
+  {
+    "tick": 308,
+    "other": "Cloth",
+    "water": 72047,
+    "reaction": -72047,
+    "net": 0
+  },
+  {
+    "tick": 309,
+    "other": "Cloth",
+    "water": 109181,
+    "reaction": -109181,
+    "net": 0
+  },
+  {
+    "tick": 310,
+    "other": "Cloth",
+    "water": 45528,
+    "reaction": -45528,
+    "net": 0
+  },
+  {
+    "tick": 311,
+    "other": "Cloth",
+    "water": 83150,
+    "reaction": -83150,
+    "net": 0
+  },
+  {
+    "tick": 312,
+    "other": "Cloth",
+    "water": 93181,
+    "reaction": -93181,
+    "net": 0
+  },
+  {
+    "tick": 313,
+    "other": "Cloth",
+    "water": 81523,
+    "reaction": -81523,
+    "net": 0
+  },
+  {
+    "tick": 314,
+    "other": "Cloth",
+    "water": 64119,
+    "reaction": -64119,
+    "net": 0
+  },
+  {
+    "tick": 315,
+    "other": "Cloth",
+    "water": 103112,
+    "reaction": -103112,
+    "net": 0
+  },
+  {
+    "tick": 316,
+    "other": "Cloth",
+    "water": 70202,
+    "reaction": -70202,
+    "net": 0
+  },
+  {
+    "tick": 317,
+    "other": "Cloth",
+    "water": 70738,
+    "reaction": -70738,
+    "net": 0
+  },
+  {
+    "tick": 318,
+    "other": "Cloth",
+    "water": 53200,
+    "reaction": -53200,
+    "net": 0
+  },
+  {
+    "tick": 319,
+    "other": "Cloth",
+    "water": 126724,
+    "reaction": -126724,
+    "net": 0
+  },
+  {
+    "tick": 320,
+    "other": "Cloth",
+    "water": 58694,
+    "reaction": -58694,
+    "net": 0
+  },
+  {
+    "tick": 321,
+    "other": "Cloth",
+    "water": 46651,
+    "reaction": -46651,
+    "net": 0
+  },
+  {
+    "tick": 322,
+    "other": "Cloth",
+    "water": 98158,
+    "reaction": -98158,
+    "net": 0
+  },
+  {
+    "tick": 323,
+    "other": "Cloth",
+    "water": 75751,
+    "reaction": -75751,
+    "net": 0
+  },
+  {
+    "tick": 324,
+    "other": "Cloth",
+    "water": 67589,
+    "reaction": -67589,
+    "net": 0
+  },
+  {
+    "tick": 325,
+    "other": "Cloth",
+    "water": 73089,
+    "reaction": -73089,
+    "net": 0
+  },
+  {
+    "tick": 326,
+    "other": "Cloth",
+    "water": 75846,
+    "reaction": -75846,
+    "net": 0
+  },
+  {
+    "tick": 327,
+    "other": "Cloth",
+    "water": 79993,
+    "reaction": -79993,
+    "net": 0
+  },
+  {
+    "tick": 328,
+    "other": "Cloth",
+    "water": 77872,
+    "reaction": -77872,
+    "net": 0
+  },
+  {
+    "tick": 329,
+    "other": "Cloth",
+    "water": 87192,
+    "reaction": -87192,
+    "net": 0
+  },
+  {
+    "tick": 330,
+    "other": "Cloth",
+    "water": 95649,
+    "reaction": -95649,
+    "net": 0
+  },
+  {
+    "tick": 331,
+    "other": "Cloth",
+    "water": 114370,
+    "reaction": -114370,
+    "net": 0
+  },
+  {
+    "tick": 332,
+    "other": "Cloth",
+    "water": 115012,
+    "reaction": -115012,
+    "net": 0
+  },
+  {
+    "tick": 333,
+    "other": "Cloth",
+    "water": 112627,
+    "reaction": -112627,
+    "net": 0
+  },
+  {
+    "tick": 334,
+    "other": "Cloth",
+    "water": 64392,
+    "reaction": -64392,
+    "net": 0
+  },
+  {
+    "tick": 335,
+    "other": "Cloth",
+    "water": 60073,
+    "reaction": -60073,
+    "net": 0
+  },
+  {
+    "tick": 336,
+    "other": "Cloth",
+    "water": 64687,
+    "reaction": -64687,
+    "net": 0
+  },
+  {
+    "tick": 337,
+    "other": "Cloth",
+    "water": 63693,
+    "reaction": -63693,
+    "net": 0
+  },
+  {
+    "tick": 338,
+    "other": "Cloth",
+    "water": 58761,
+    "reaction": -58761,
+    "net": 0
+  },
+  {
+    "tick": 339,
+    "other": "Cloth",
+    "water": 104589,
+    "reaction": -104589,
+    "net": 0
+  },
+  {
+    "tick": 340,
+    "other": "Cloth",
+    "water": 73565,
+    "reaction": -73565,
+    "net": 0
+  },
+  {
+    "tick": 341,
+    "other": "Cloth",
+    "water": 97455,
+    "reaction": -97455,
+    "net": 0
+  },
+  {
+    "tick": 342,
+    "other": "Hair",
+    "water": 62039,
+    "reaction": -62039,
+    "net": 0
+  },
+  {
+    "tick": 343,
+    "other": "Cloth",
+    "water": 77688,
+    "reaction": -77688,
+    "net": 0
+  },
+  {
+    "tick": 344,
+    "other": "Cloth",
+    "water": 93646,
+    "reaction": -93646,
+    "net": 0
+  },
+  {
+    "tick": 345,
+    "other": "Cloth",
+    "water": 92601,
+    "reaction": -92601,
+    "net": 0
+  },
+  {
+    "tick": 346,
+    "other": "Cloth",
+    "water": 77564,
+    "reaction": -77564,
+    "net": 0
+  },
+  {
+    "tick": 347,
+    "other": "Cloth",
+    "water": 127763,
+    "reaction": -127763,
+    "net": 0
+  },
+  {
+    "tick": 348,
+    "other": "Cloth",
+    "water": 87249,
+    "reaction": -87249,
+    "net": 0
+  },
+  {
+    "tick": 349,
+    "other": "Cloth",
+    "water": 61570,
+    "reaction": -61570,
+    "net": 0
+  },
+  {
+    "tick": 350,
+    "other": "Cloth",
+    "water": 80482,
+    "reaction": -80482,
+    "net": 0
+  },
+  {
+    "tick": 351,
+    "other": "Hair",
+    "water": 57763,
+    "reaction": -57763,
+    "net": 0
+  },
+  {
+    "tick": 352,
+    "other": "Hair",
+    "water": 64473,
+    "reaction": -64473,
+    "net": 0
+  },
+  {
+    "tick": 353,
+    "other": "Cloth",
+    "water": 131244,
+    "reaction": -131244,
+    "net": 0
+  },
+  {
+    "tick": 354,
+    "other": "Cloth",
+    "water": 65464,
+    "reaction": -65464,
+    "net": 0
+  },
+  {
+    "tick": 355,
+    "other": "Cloth",
+    "water": 71479,
+    "reaction": -71479,
+    "net": 0
+  },
+  {
+    "tick": 356,
+    "other": "Cloth",
+    "water": 70024,
+    "reaction": -70024,
+    "net": 0
+  },
+  {
+    "tick": 357,
+    "other": "Cloth",
+    "water": 67216,
+    "reaction": -67216,
+    "net": 0
+  },
+  {
+    "tick": 358,
+    "other": "Hair",
+    "water": 54140,
+    "reaction": -54140,
+    "net": 0
+  },
+  {
+    "tick": 359,
+    "other": "Hair",
+    "water": 56654,
+    "reaction": -56654,
+    "net": 0
+  },
+  {
+    "tick": 360,
+    "other": "Cloth",
+    "water": 85131,
+    "reaction": -85131,
+    "net": 0
+  },
+  {
+    "tick": 361,
+    "other": "Cloth",
+    "water": 72905,
+    "reaction": -72905,
+    "net": 0
+  },
+  {
+    "tick": 362,
+    "other": "Cloth",
+    "water": 63541,
+    "reaction": -63541,
+    "net": 0
+  },
+  {
+    "tick": 363,
+    "other": "Cloth",
+    "water": 85503,
+    "reaction": -85503,
+    "net": 0
+  },
+  {
+    "tick": 364,
+    "other": "Cloth",
+    "water": 79050,
+    "reaction": -79050,
+    "net": 0
+  },
+  {
+    "tick": 365,
+    "other": "Cloth",
+    "water": 61828,
+    "reaction": -61828,
+    "net": 0
+  },
+  {
+    "tick": 366,
+    "other": "Cloth",
+    "water": 71152,
+    "reaction": -71152,
+    "net": 0
+  },
+  {
+    "tick": 367,
+    "other": "Cloth",
+    "water": 84175,
+    "reaction": -84175,
+    "net": 0
+  },
+  {
+    "tick": 368,
+    "other": "Cloth",
+    "water": 73028,
+    "reaction": -73028,
+    "net": 0
+  },
+  {
+    "tick": 369,
+    "other": "Cloth",
+    "water": 77631,
+    "reaction": -77631,
+    "net": 0
+  },
+  {
+    "tick": 370,
+    "other": "Cloth",
+    "water": 76283,
+    "reaction": -76283,
+    "net": 0
+  },
+  {
+    "tick": 371,
+    "other": "Cloth",
+    "water": 80415,
+    "reaction": -80415,
+    "net": 0
+  },
+  {
+    "tick": 372,
+    "other": "Cloth",
+    "water": 86432,
+    "reaction": -86432,
+    "net": 0
+  },
+  {
+    "tick": 373,
+    "other": "Cloth",
+    "water": 83672,
+    "reaction": -83672,
+    "net": 0
+  },
+  {
+    "tick": 374,
+    "other": "Cloth",
+    "water": 52547,
+    "reaction": -52547,
+    "net": 0
+  },
+  {
+    "tick": 375,
+    "other": "Hair",
+    "water": 55518,
+    "reaction": -55518,
+    "net": 0
+  },
+  {
+    "tick": 376,
+    "other": "Cloth",
+    "water": 58626,
+    "reaction": -58626,
+    "net": 0
+  },
+  {
+    "tick": 377,
+    "other": "Cloth",
+    "water": 62463,
+    "reaction": -62463,
+    "net": 0
+  },
+  {
+    "tick": 378,
+    "other": "Cloth",
+    "water": 69745,
+    "reaction": -69745,
+    "net": 0
+  },
+  {
+    "tick": 379,
+    "other": "Cloth",
+    "water": 64686,
+    "reaction": -64686,
+    "net": 0
+  },
+  {
+    "tick": 380,
+    "other": "Cloth",
+    "water": 60630,
+    "reaction": -60630,
+    "net": 0
+  },
+  {
+    "tick": 381,
+    "other": "Cloth",
+    "water": 105949,
+    "reaction": -105949,
+    "net": 0
+  },
+  {
+    "tick": 382,
+    "other": "Hair",
+    "water": 69454,
+    "reaction": -69454,
+    "net": 0
+  },
+  {
+    "tick": 383,
+    "other": "Hair",
+    "water": 94998,
+    "reaction": -94998,
+    "net": 0
+  },
+  {
+    "tick": 384,
+    "other": "Cloth",
+    "water": 73639,
+    "reaction": -73639,
+    "net": 0
+  },
+  {
+    "tick": 385,
+    "other": "Cloth",
+    "water": 39913,
+    "reaction": -39913,
+    "net": 0
+  },
+  {
+    "tick": 386,
+    "other": "Cloth",
+    "water": 48180,
+    "reaction": -48180,
+    "net": 0
+  },
+  {
+    "tick": 387,
+    "other": "Hair",
+    "water": 110096,
+    "reaction": -110096,
+    "net": 0
+  },
+  {
+    "tick": 388,
+    "other": "Cloth",
+    "water": 60271,
+    "reaction": -60271,
+    "net": 0
+  },
+  {
+    "tick": 389,
+    "other": "Cloth",
+    "water": 78590,
+    "reaction": -78590,
+    "net": 0
+  },
+  {
+    "tick": 390,
+    "other": "Cloth",
+    "water": 109066,
+    "reaction": -109066,
+    "net": 0
+  },
+  {
+    "tick": 391,
+    "other": "Hair",
+    "water": 93589,
+    "reaction": -93589,
+    "net": 0
+  },
+  {
+    "tick": 392,
+    "other": "Cloth",
+    "water": 129977,
+    "reaction": -129977,
+    "net": 0
+  },
+  {
+    "tick": 393,
+    "other": "Cloth",
+    "water": 92725,
+    "reaction": -92725,
+    "net": 0
+  },
+  {
+    "tick": 394,
+    "other": "Cloth",
+    "water": 69987,
+    "reaction": -69987,
+    "net": 0
+  },
+  {
+    "tick": 395,
+    "other": "Cloth",
+    "water": 69783,
+    "reaction": -69783,
+    "net": 0
+  },
+  {
+    "tick": 396,
+    "other": "Cloth",
+    "water": 82277,
+    "reaction": -82277,
+    "net": 0
+  },
+  {
+    "tick": 397,
+    "other": "Cloth",
+    "water": 62706,
+    "reaction": -62706,
+    "net": 0
+  },
+  {
+    "tick": 398,
+    "other": "Hair",
+    "water": 75416,
+    "reaction": -75416,
+    "net": 0
+  },
+  {
+    "tick": 399,
+    "other": "Hair",
+    "water": 73214,
+    "reaction": -73214,
+    "net": 0
+  },
+  {
+    "tick": 400,
+    "other": "Cloth",
+    "water": 60806,
+    "reaction": -60806,
+    "net": 0
+  },
+  {
+    "tick": 401,
+    "other": "Cloth",
+    "water": 54079,
+    "reaction": -54079,
+    "net": 0
+  },
+  {
+    "tick": 402,
+    "other": "Cloth",
+    "water": 63085,
+    "reaction": -63085,
+    "net": 0
+  },
+  {
+    "tick": 403,
+    "other": "Cloth",
+    "water": 72037,
+    "reaction": -72037,
+    "net": 0
+  },
+  {
+    "tick": 404,
+    "other": "Cloth",
+    "water": 90499,
+    "reaction": -90499,
+    "net": 0
+  },
+  {
+    "tick": 405,
+    "other": "Cloth",
+    "water": 70942,
+    "reaction": -70942,
+    "net": 0
+  },
+  {
+    "tick": 406,
+    "other": "Hair",
+    "water": 61261,
+    "reaction": -61261,
+    "net": 0
+  },
+  {
+    "tick": 407,
+    "other": "Cloth",
+    "water": 54595,
+    "reaction": -54595,
+    "net": 0
+  },
+  {
+    "tick": 408,
+    "other": "Cloth",
+    "water": 64147,
+    "reaction": -64147,
+    "net": 0
+  },
+  {
+    "tick": 409,
+    "other": "Cloth",
+    "water": 59885,
+    "reaction": -59885,
+    "net": 0
+  },
+  {
+    "tick": 410,
+    "other": "Cloth",
+    "water": 92206,
+    "reaction": -92206,
+    "net": 0
+  },
+  {
+    "tick": 411,
+    "other": "Cloth",
+    "water": 67503,
+    "reaction": -67503,
+    "net": 0
+  },
+  {
+    "tick": 412,
+    "other": "Cloth",
+    "water": 68658,
+    "reaction": -68658,
+    "net": 0
+  },
+  {
+    "tick": 413,
+    "other": "Cloth",
+    "water": 105472,
+    "reaction": -105472,
+    "net": 0
+  },
+  {
+    "tick": 414,
+    "other": "Cloth",
+    "water": 61751,
+    "reaction": -61751,
+    "net": 0
+  },
+  {
+    "tick": 415,
+    "other": "Hair",
+    "water": 51271,
+    "reaction": -51271,
+    "net": 0
+  },
+  {
+    "tick": 416,
+    "other": "Cloth",
+    "water": 69912,
+    "reaction": -69912,
+    "net": 0
+  },
+  {
+    "tick": 417,
+    "other": "Cloth",
+    "water": 56811,
+    "reaction": -56811,
+    "net": 0
+  },
+  {
+    "tick": 418,
+    "other": "Cloth",
+    "water": 78359,
+    "reaction": -78359,
+    "net": 0
+  },
+  {
+    "tick": 419,
+    "other": "Cloth",
+    "water": 53407,
+    "reaction": -53407,
+    "net": 0
+  },
+  {
+    "tick": 420,
+    "other": "Cloth",
+    "water": 50750,
+    "reaction": -50750,
+    "net": 0
+  },
+  {
+    "tick": 421,
+    "other": "Cloth",
+    "water": 63857,
+    "reaction": -63857,
+    "net": 0
+  },
+  {
+    "tick": 422,
+    "other": "Cloth",
+    "water": 54639,
+    "reaction": -54639,
+    "net": 0
+  },
+  {
+    "tick": 423,
+    "other": "Cloth",
+    "water": 75335,
+    "reaction": -75335,
+    "net": 0
+  },
+  {
+    "tick": 424,
+    "other": "Cloth",
+    "water": 76276,
+    "reaction": -76276,
+    "net": 0
+  },
+  {
+    "tick": 425,
+    "other": "Cloth",
+    "water": 63968,
+    "reaction": -63968,
+    "net": 0
+  },
+  {
+    "tick": 426,
+    "other": "Cloth",
+    "water": 53875,
+    "reaction": -53875,
+    "net": 0
+  },
+  {
+    "tick": 427,
+    "other": "Cloth",
+    "water": 66906,
+    "reaction": -66906,
+    "net": 0
+  },
+  {
+    "tick": 428,
+    "other": "Cloth",
+    "water": 78101,
+    "reaction": -78101,
+    "net": 0
+  },
+  {
+    "tick": 429,
+    "other": "Cloth",
+    "water": 61755,
+    "reaction": -61755,
+    "net": 0
+  },
+  {
+    "tick": 430,
+    "other": "Cloth",
+    "water": 55072,
+    "reaction": -55072,
+    "net": 0
+  },
+  {
+    "tick": 431,
+    "other": "Hair",
+    "water": 52516,
+    "reaction": -52516,
+    "net": 0
+  },
+  {
+    "tick": 432,
+    "other": "Cloth",
+    "water": 55865,
+    "reaction": -55865,
+    "net": 0
+  },
+  {
+    "tick": 433,
+    "other": "Cloth",
+    "water": 52164,
+    "reaction": -52164,
+    "net": 0
+  },
+  {
+    "tick": 434,
+    "other": "Cloth",
+    "water": 51882,
+    "reaction": -51882,
+    "net": 0
+  },
+  {
+    "tick": 435,
+    "other": "Cloth",
+    "water": 86474,
+    "reaction": -86474,
+    "net": 0
+  },
+  {
+    "tick": 436,
+    "other": "Cloth",
+    "water": 72634,
+    "reaction": -72634,
+    "net": 0
+  },
+  {
+    "tick": 437,
+    "other": "Cloth",
+    "water": 73405,
+    "reaction": -73405,
+    "net": 0
+  },
+  {
+    "tick": 438,
+    "other": "Cloth",
+    "water": 69018,
+    "reaction": -69018,
+    "net": 0
+  },
+  {
+    "tick": 439,
+    "other": "Hair",
+    "water": 86038,
+    "reaction": -86038,
+    "net": 0
+  },
+  {
+    "tick": 440,
+    "other": "Hair",
+    "water": 88512,
+    "reaction": -88512,
+    "net": 0
+  },
+  {
+    "tick": 441,
+    "other": "Hair",
+    "water": 58632,
+    "reaction": -58632,
+    "net": 0
+  },
+  {
+    "tick": 442,
+    "other": "Hair",
+    "water": 60136,
+    "reaction": -60136,
+    "net": 0
+  },
+  {
+    "tick": 443,
+    "other": "Hair",
+    "water": 60607,
+    "reaction": -60607,
+    "net": 0
+  },
+  {
+    "tick": 444,
+    "other": "Cloth",
+    "water": 69059,
+    "reaction": -69059,
+    "net": 0
+  },
+  {
+    "tick": 445,
+    "other": "Cloth",
+    "water": 80003,
+    "reaction": -80003,
+    "net": 0
+  },
+  {
+    "tick": 446,
+    "other": "Cloth",
+    "water": 75309,
+    "reaction": -75309,
+    "net": 0
+  },
+  {
+    "tick": 447,
+    "other": "Cloth",
+    "water": 67757,
+    "reaction": -67757,
+    "net": 0
+  },
+  {
+    "tick": 448,
+    "other": "Cloth",
+    "water": 85196,
+    "reaction": -85196,
+    "net": 0
+  },
+  {
+    "tick": 449,
+    "other": "Hair",
+    "water": 46281,
+    "reaction": -46281,
+    "net": 0
+  },
+  {
+    "tick": 450,
+    "other": "Cloth",
+    "water": 55039,
+    "reaction": -55039,
+    "net": 0
+  },
+  {
+    "tick": 451,
+    "other": "Cloth",
+    "water": 62342,
+    "reaction": -62342,
+    "net": 0
+  },
+  {
+    "tick": 452,
+    "other": "Cloth",
+    "water": 50798,
+    "reaction": -50798,
+    "net": 0
+  },
+  {
+    "tick": 453,
+    "other": "Cloth",
+    "water": 89948,
+    "reaction": -89948,
+    "net": 0
+  },
+  {
+    "tick": 454,
+    "other": "Cloth",
+    "water": 67237,
+    "reaction": -67237,
+    "net": 0
+  },
+  {
+    "tick": 455,
+    "other": "Cloth",
+    "water": 94308,
+    "reaction": -94308,
+    "net": 0
+  },
+  {
+    "tick": 456,
+    "other": "Cloth",
+    "water": 110564,
+    "reaction": -110564,
+    "net": 0
+  },
+  {
+    "tick": 457,
+    "other": "Cloth",
+    "water": 72335,
+    "reaction": -72335,
+    "net": 0
+  },
+  {
+    "tick": 458,
+    "other": "Cloth",
+    "water": 47973,
+    "reaction": -47973,
+    "net": 0
+  },
+  {
+    "tick": 459,
+    "other": "Cloth",
+    "water": 73915,
+    "reaction": -73915,
+    "net": 0
+  },
+  {
+    "tick": 460,
+    "other": "Cloth",
+    "water": 71830,
+    "reaction": -71830,
+    "net": 0
+  },
+  {
+    "tick": 461,
+    "other": "Cloth",
+    "water": 66105,
+    "reaction": -66105,
+    "net": 0
+  },
+  {
+    "tick": 462,
+    "other": "Cloth",
+    "water": 40903,
+    "reaction": -40903,
+    "net": 0
+  },
+  {
+    "tick": 463,
+    "other": "Hair",
+    "water": 88408,
+    "reaction": -88408,
+    "net": 0
+  },
+  {
+    "tick": 464,
+    "other": "Cloth",
+    "water": 64602,
+    "reaction": -64602,
+    "net": 0
+  },
+  {
+    "tick": 465,
+    "other": "Cloth",
+    "water": 52021,
+    "reaction": -52021,
+    "net": 0
+  },
+  {
+    "tick": 466,
+    "other": "Hair",
+    "water": 68689,
+    "reaction": -68689,
+    "net": 0
+  },
+  {
+    "tick": 467,
+    "other": "Hair",
+    "water": 85514,
+    "reaction": -85514,
+    "net": 0
+  },
+  {
+    "tick": 468,
+    "other": "Cloth",
+    "water": 78229,
+    "reaction": -78229,
+    "net": 0
+  },
+  {
+    "tick": 469,
+    "other": "Cloth",
+    "water": 57600,
+    "reaction": -57600,
+    "net": 0
+  },
+  {
+    "tick": 470,
+    "other": "Cloth",
+    "water": 47611,
+    "reaction": -47611,
+    "net": 0
+  },
+  {
+    "tick": 471,
+    "other": "Cloth",
+    "water": 55237,
+    "reaction": -55237,
+    "net": 0
+  },
+  {
+    "tick": 472,
+    "other": "Cloth",
+    "water": 69058,
+    "reaction": -69058,
+    "net": 0
+  },
+  {
+    "tick": 473,
+    "other": "Cloth",
+    "water": 78941,
+    "reaction": -78941,
+    "net": 0
+  },
+  {
+    "tick": 474,
+    "other": "Cloth",
+    "water": 89198,
+    "reaction": -89198,
+    "net": 0
+  },
+  {
+    "tick": 475,
+    "other": "Cloth",
+    "water": 74020,
+    "reaction": -74020,
+    "net": 0
+  },
+  {
+    "tick": 476,
+    "other": "Cloth",
+    "water": 68384,
+    "reaction": -68384,
+    "net": 0
+  },
+  {
+    "tick": 477,
+    "other": "Cloth",
+    "water": 100215,
+    "reaction": -100215,
+    "net": 0
+  },
+  {
+    "tick": 478,
+    "other": "Cloth",
+    "water": 59368,
+    "reaction": -59368,
+    "net": 0
+  },
+  {
+    "tick": 479,
+    "other": "Hair",
+    "water": 69790,
+    "reaction": -69790,
+    "net": 0
+  },
+  {
+    "tick": 480,
+    "other": "Cloth",
+    "water": 78729,
+    "reaction": -78729,
+    "net": 0
+  },
+  {
+    "tick": 481,
+    "other": "Cloth",
+    "water": 83339,
+    "reaction": -83339,
+    "net": 0
+  },
+  {
+    "tick": 482,
+    "other": "Cloth",
+    "water": 57374,
+    "reaction": -57374,
+    "net": 0
+  },
+  {
+    "tick": 483,
+    "other": "Hair",
+    "water": 77759,
+    "reaction": -77759,
+    "net": 0
+  },
+  {
+    "tick": 484,
+    "other": "Cloth",
+    "water": 95591,
+    "reaction": -95591,
+    "net": 0
+  },
+  {
+    "tick": 485,
+    "other": "Cloth",
+    "water": 80622,
+    "reaction": -80622,
+    "net": 0
+  },
+  {
+    "tick": 486,
+    "other": "Cloth",
+    "water": 93116,
+    "reaction": -93116,
+    "net": 0
+  },
+  {
+    "tick": 487,
+    "other": "Cloth",
+    "water": 94562,
+    "reaction": -94562,
+    "net": 0
+  },
+  {
+    "tick": 488,
+    "other": "Cloth",
+    "water": 79487,
+    "reaction": -79487,
+    "net": 0
+  },
+  {
+    "tick": 489,
+    "other": "Cloth",
+    "water": 108019,
+    "reaction": -108019,
+    "net": 0
+  },
+  {
+    "tick": 490,
+    "other": "Cloth",
+    "water": 47110,
+    "reaction": -47110,
+    "net": 0
+  },
+  {
+    "tick": 491,
+    "other": "Hair",
+    "water": 49141,
+    "reaction": -49141,
+    "net": 0
+  },
+  {
+    "tick": 492,
+    "other": "Cloth",
+    "water": 67396,
+    "reaction": -67396,
+    "net": 0
+  },
+  {
+    "tick": 493,
+    "other": "Hair",
+    "water": 94134,
+    "reaction": -94134,
+    "net": 0
+  },
+  {
+    "tick": 494,
+    "other": "Cloth",
+    "water": 52749,
+    "reaction": -52749,
+    "net": 0
+  },
+  {
+    "tick": 495,
+    "other": "Cloth",
+    "water": 54996,
+    "reaction": -54996,
+    "net": 0
+  },
+  {
+    "tick": 496,
+    "other": "Hair",
+    "water": 51352,
+    "reaction": -51352,
+    "net": 0
+  },
+  {
+    "tick": 497,
+    "other": "Hair",
+    "water": 55520,
+    "reaction": -55520,
+    "net": 0
+  },
+  {
+    "tick": 498,
+    "other": "Hair",
+    "water": 47238,
+    "reaction": -47238,
+    "net": 0
+  },
+  {
+    "tick": 499,
+    "other": "Cloth",
+    "water": 45801,
+    "reaction": -45801,
+    "net": 0
+  },
+  {
+    "tick": 500,
+    "other": "Hair",
+    "water": 60008,
+    "reaction": -60008,
+    "net": 0
+  },
+  {
+    "tick": 501,
+    "other": "Cloth",
+    "water": 63979,
+    "reaction": -63979,
+    "net": 0
+  },
+  {
+    "tick": 502,
+    "other": "Cloth",
+    "water": 62646,
+    "reaction": -62646,
+    "net": 0
+  },
+  {
+    "tick": 503,
+    "other": "Hair",
+    "water": 92662,
+    "reaction": -92662,
+    "net": 0
+  }
+]
